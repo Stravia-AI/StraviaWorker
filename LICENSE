@@ -1,0 +1,15 @@
+# StraviaWorker Commercial Binary License
+
+Copyright (c) Stravia Contributors. All rights reserved.
+
+## Scope
+
+This license governs the compiled binaries, container images, signed manifests, and runtime components distributed through the `Stravia-AI/StraviaWorker` repository ("StraviaWorker"). StraviaWorker is closed-source commercial software.
+
+## Terms
+
+1. **Community Edition Single-Node Use**: You may download and run unmodified official StraviaWorker binaries in conjunction with a self-hosted Stravia Community Edition (`StraviaPlatform`) instance within the built-in Community Edition capability baseline (single online worker node).
+2. **Commercial Features & Multi-Node Use**: Multi-node orchestration, managed browser runtime (`StraviaIris`), and other commercial capabilities require a valid, unexpired, cryptographically signed Stravia Commercial License (`Pro` or `Enterprise`) verified offline by StraviaWorker.
+3. **No Reverse Engineering or Circumvention**: You may not reverse engineer, decompile, disassemble, or tamper with StraviaWorker binaries, Minisign signature checks, or offline entitlement verification.
+4. **No Unauthorized Redistribution**: Except as expressly authorized in writing by Stravia, you may not redistribute modified or unmodified StraviaWorker binaries, container images, or signed components, or offer StraviaWorker as a standalone hosted service.
+5. **No Warranty**: STRAVIAWORKER IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, EXCEPT AS EXPRESSLY AGREED IN A SEPARATE COMMERCIAL CONTRACT.
